@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Menu</title>
+
+  <style>
+
+    .btn {
+            display: inline-block;
+            padding: 15px 50px;
+            background: #ff5a6e;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+
+      background:
+      radial-gradient(circle at top,#3b1b68,#14051f 70%);
+
+      overflow:hidden;
+    }
+
+    /* Logo */
+    .logo{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .logo h1{
+      font-size:70px;
+      color:#ff5a6e;
+      letter-spacing:5px;
+      font-weight:bold;
+      text-transform:uppercase;
+      text-align: Left
+    }
+
+    .logo p{
+      color:#ff5a6e;
+      letter-spacing:4px;
+      margin-top:5px;
+      font-size:35px;
+      text-align: Left
+    }
+
+    /* Menu */
+    .menu{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+
+
+    .btn:hover{
+      transform:scale(1.05);
+      background:#ff7586;
+
+      box-shadow:0 0 20px rgba(255,90,110,0.6);
+    }
+
+
+
+    /* Glow effect */
+    body::before{
+      content:"";
+      position:absolute;
+      width:500px;
+      height:500px;
+
+      background:rgba(255,90,110,0.15);
+      filter:blur(120px);
+
+      border-radius:50%;
+
+      top:-100px;
+      right:-100px;
+    }
+
+    body::after{
+      content:"";
+      position:absolute;
+      width:400px;
+      height:400px;
+
+      background:rgba(123,0,255,0.2);
+      filter:blur(120px);
+
+      border-radius:50%;
+
+      bottom:-100px;
+      left:-100px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Logo -->
+  <div class="logo">
+    <h1>Cách chơi:</h1>
+    <p> WASD để di chuyển </p>
+    <p> Đừng để bị bot bắt</p>
+  </div>
+  
+
+  <!-- Buttons -->
+  <div class="menu">
+    <a href="bai5.html" class="btn">Back</a>>
+
+    
+
+  </div>
+
+
+
+</body>
+</html>

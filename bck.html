@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa Hàng Online</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 50px;
+            background: #2e90a8;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: 0.3s;
+            text-align: center;
+            margin-right: auto;
+        }
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        .btn:hover{
+            transform:scale(1.05);
+            background:#00ccff;
+            box-shadow:0 0 20px rgba(32, 114, 151, 0.6);
+        }
+
+        .cart-float {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #0078ff;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            text-decoration: none;
+            font-size: 28px;
+            z-index: 1000;
+        }
+
+        .cart-float:hover,
+        .game-float:hover {
+            transform: translateY(-2px);
+            background: #005fcc;
+        }
+
+        .game-float {
+            position: fixed;
+            right: 90px;
+            bottom: 20px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #0078ff;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            text-decoration: none;
+            font-size: 28px;
+            z-index: 1000;
+        }
+
+        .cart-float {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #0078ff;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            text-decoration: none;
+            font-size: 28px;
+            z-index: 1000;
+        }
+
+        header {
+            background: #0078ff;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: #005fcc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .banner {
+            text-align: center;
+            padding: 50px;
+            background: white;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+            flex-wrap: wrap;
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        .product {
+            background: white;
+            flex: 1 1 calc(33.333% - 20px);
+            max-width: 250px;
+            min-width: 220px;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #0078ff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<audio autoplay loop>
+    <source src="Elevator Music.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+    <h1>Cửa hàng không khí</h1>
+    <p>Mua sắm nhanh chóng - Giá tốt</p>
+</header>
+
+<nav>
+    <a href="#">Trang Chủ</a>
+    <a href="#">Sản Phẩm</a>
+</nav>
+
+    <a href="bai5.html" class="game-float" title="Game">🎮</a>
+    <a href="cart.html" class="cart-float" title="Giỏ hàng">🛒</a>
+
+<div class="banner">
+    <h2>Chào mừng đến với cửa hàng!</h2>
+    <p>Giảm giá lên đến 30% cho nhiều sản phẩm.</p>
+</div>
+
+<div class="products">
+    <div class="product">
+        <img src="air.jpg">
+        <h3>Không khí bình thường</h3>
+        <p>10.000 VNĐ</p>
+        <button onclick="window.location.href='customize.html?product=Không%20khí%20bình%20thường'">Mua ngay</button>
+    </div>
+
+    <div class="product">
+        <img src="smoke.png">
+        <h3>Khói</h3>
+        <p>20.000 VNĐ</p>
+        <button onclick="window.location.href='customize.html?product=Khói'">Mua ngay</button>
+    </div>
+
+    <div class="product">
+        <img src="cold air.png">
+        <h3>Không khí lạnh</h3>
+        <p>15.000 VNĐ</p>
+        <button onclick="window.location.href='customize.html?product=Không%20khí%20lạnh'">Mua ngay</button>
+    </div>
+
+    <div class="product">
+        <img src="Nature.png">
+        <h3>Không khí tự nhiên</h3>
+        <p>20.000 VNĐ</p>
+        <button onclick="window.location.href='customize.html?product=Không%20khí%20tự%20nhiên'">Mua ngay</button>
+    </div>
+
+    <div class="product">
+        <img src="Stink.png">
+        <h3>Không khí ô nhiễm</h3>
+        <p>25.000 VNĐ</p>
+        <button onclick="window.location.href='customize.html?product=Không%20khí%20ô%20nhiễm'">Mua ngay</button>
+    </div>
+
+    <div class="product">
+        <img src="Gacha box.jpg">
+        <h3>Túi mù</h3>
+        <p>10.000 VNĐ</p>
+        <button onclick="window.location.href='customize.html?product=Túi%20mù'">Mua ngay</button>
+    </div>
+</div>
+
+<footer>
+    © 2026 Cửa Hàng Online - All Rights Reserved
+</footer>
+
+
+
+</body>
+</html>

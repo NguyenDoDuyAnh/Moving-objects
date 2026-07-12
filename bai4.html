@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game</title>
+
+<style>
+    .btn {
+            display: inline-block;
+            padding: 15px 50px;
+            background: #ff5a6e;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+    
+    body{
+        margin:0;
+        overflow:hidden;
+        background:#222;
+    }
+
+    #box{
+        width:100px;
+        height:100px;
+        background:red;
+        position:absolute;
+        top:200px;
+        left:200px;
+        border-radius:12px;
+    }
+</style>
+</head>
+<body>
+
+<div id="box"></div>
+
+<script>
+const box = document.getElementById("box");
+
+let x = 200;
+let y = 200;
+const speed = 10;
+
+document.addEventListener("keydown", (e) => {
+
+    if(e.key === "w"){
+        y -= speed;
+    }
+
+    if(e.key === "s"){
+        y += speed;
+    }
+
+    if(e.key === "a"){
+        x -= speed;
+    }
+
+    if(e.key === "d"){
+        x += speed;
+    }
+
+    box.style.left = x + "px";
+    box.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
